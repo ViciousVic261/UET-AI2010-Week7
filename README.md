@@ -42,8 +42,6 @@
   - Weight decay (`alpha=1.0`): `train=0.883`, `test=0.858`
   - Early stopping: `train=0.778`, `test=0.800`
 
-*(Ghi chú: Bạn có thể dán thêm kết quả thực tế in ra từ Terminal của máy bạn hoặc ảnh chụp màn hình chạy code vào mục này nếu giảng viên yêu cầu.)*
-
 ---
 
 ## 3. Trả lời câu hỏi thảo luận
